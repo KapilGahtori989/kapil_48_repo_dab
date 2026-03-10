@@ -1,0 +1,4 @@
+variables:
+  my_cluster_name:
+    description: nothing
+    default: workspace

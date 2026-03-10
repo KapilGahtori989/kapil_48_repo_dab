@@ -1,0 +1,15 @@
+resources:
+  pipelines:
+    pipeline_demo_pipeline:
+      name: demo_pipeline
+      libraries:
+        - glob:
+            include: ../../src/kapil48_practice/pipelines/demo_pipeline/transformations/**
+      schema: default
+      continuous: false
+      development: false
+      photon: true
+      channel: CURRENT
+      catalog: ${var.my_cluster_name}
+      serverless: true
+      root_path: /Workspace/Users/kapilgahtori48@gmail.com/dab_practice/DEV/.bundle/kapil48_practice/dev/files/src/kapil48_practice/pipelines/demo_pipeline
